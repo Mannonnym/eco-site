@@ -1,0 +1,37 @@
+[
+  {
+    "email": "asma@gmail.com",
+    "username": "asma",
+    "password": "aaaa"
+  },
+  {
+    "email": null,
+    "username": "asma",
+    "password": "aaaa"
+  },
+  {
+    "email": null,
+    "username": "asma",
+    "password": "aaaa"
+  },
+  {
+    "email": "asma@gmail.com",
+    "username": "asma",
+    "password": "asma"
+  },
+  {
+    "email": null,
+    "username": "asma",
+    "password": "asma"
+  },
+  {
+    "email": "asma1@gmail.com",
+    "username": "asma1",
+    "password": "asma1"
+  },
+  {
+    "email": null,
+    "username": "asma1",
+    "password": "asma1"
+  }
+]

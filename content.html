@@ -1,0 +1,25 @@
+<!-- upload.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link  rel="icon" type="img/png" href="logo.png.png" >
+  <title>Sprouty</title>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="content.css" />
+</head>
+<body>
+
+  <h1>Upload Your Tree</h1>
+
+  <form action="/upload" method="POST" enctype="multipart/form-data">
+    <label for="image">Tree Image:</label>
+    <input type="file" name="image" id="image" accept="image/*" required><br><br>
+
+    <label for="description">Description:</label><br>
+    <textarea name="description" id="description" rows="5" cols="40" placeholder="Tell us about your tree..." required></textarea><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+
+</body>
+</html>

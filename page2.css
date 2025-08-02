@@ -1,0 +1,44 @@
+/* Background image */
+body {
+  background-image: url("login.png");
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+/* Blob shape */
+.blob {
+  width: 200px;
+  height: 200px;
+  border-radius: 60% 40% 30% 70% / 50% 60% 40% 50%;
+  background-color: #053726;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+/* Second blob offset */
+.second {
+  transform: translateY(-40px);
+}
+
+/* Optional hover effect */
+.blob:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
+.blob-text{
+width: 50px;;
+
+}

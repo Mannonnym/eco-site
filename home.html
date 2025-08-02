@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link  rel="icon" type="img/png" href="logo.png.png" >
+  <title>Sprouty</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <img src="logo.png.png" alt="Logo" class="logo">
+    <div class="nav-buttons">
+      <a href="login.html" class="nav-btn">Login</a>
+      <a href="signup.html" class="nav-btn signup">Sign Up</a>
+    </div>
+  </header>
+
+  <main class="main">
+    <h1>Plant the Dream,Watch it Grow</h1>
+
+    <div class="card" onclick="toggleCard('intro')">
+      <h2 class="card-title" id="intro-title">Who Are We?</h2>
+      <div class="card-content" id="intro">
+      
+        <p>
+Sprouty is a fun eco-platform for kids and families. It helps children plant, follow their plants' growth, share photos, and join green competitions — all while learning to care for nature. 🌱
+Sprouy… planting hope with every seed. 🌿
+        </p>
+      </div>
+    </div>
+
+    <div class="card" onclick="toggleCard('goals')">
+      <h2 class="card-title" id="goals-title">Our Goals</h2>
+      <div class="card-content" id="goals">
+        <ul>
+          <pre>
+          <li> Encourage eco-friendly creativity</li>
+          <li> Share plant growth with photos</li>
+          <li> Organize green competitions</li>
+          <li> Promote environmental awareness</li>
+          <li>  Contribute to food security</li>
+          </pre>
+        </ul>
+      </div>
+    </div>
+    <a href="page2.html" class="next-button">Next</a>
+  </main>
+
+  <footer class="footer">
+    <p>📬 Contact us: <a href="mailto:sprouty@green.org">sprouty@green.org</a> <a href="https://www.instagram.com/sproutyyyyyyy">instagram</a> | © 2025 Eco Project</p>
+  </footer>
+  <script>
+  function toggleCard(id) {
+    const content = document.getElementById(id);
+    content.classList.toggle('open');
+  }
+</script>
+
+ 
+</body>
+</html>
+
+
